@@ -1,7 +1,9 @@
 ## History
 Once I've found a broken cashier without money box which had an VFD indicator on-board. No more electronics was there. I decided to take it home and try to run it. Seven years passed, I've managed to implement that. 
+
 Display is made on the basis of SN75518N. This is a special driver for VFDs. It takes serial signal on input and transforms it to a parallel signal on output legs. 
-I choose an RPi as a development device. I realize that a PC with Linux on-board is an overkill for this task, but I wanted to create a prototype first. So a program was written in Python in order to show time, date and weather (now only a stub).
+
+I chose an RPi as a development device. I realize that a PC with Linux on-board is an overkill for this task, but I wanted to create a prototype first. So a program was written in Python in order to show time, date and weather (now only a stub).
 
 ## Plans
 As currently picture on screen is not very stable, some waves are seen running back and forth, I want to try (given in order of implementation):
